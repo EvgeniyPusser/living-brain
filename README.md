@@ -13,4 +13,7 @@ having its own growing, learning brain — not battery tricks alone.
 Objects: drone first, then house, car, aircraft and others, all on one shared core.
 
 - `experiments/drone_energy_v0.py` — first energy/heat baseline for the drone (no learning yet).
+- `experiments/drone_brain_v1.py` — the drone's own learning, growing net decides when to come home over a
+  400-mission life (cold, aging, wind, silent damage). Compared with a timer, rules and fixed net sizes.
+  Run: `python drone_brain_v1.py 10` (about 4 minutes).
 - `docs/` — designs.
