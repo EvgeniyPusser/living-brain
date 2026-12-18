@@ -16,4 +16,8 @@ Objects: drone first, then house, car, aircraft and others, all on one shared co
 - `experiments/drone_brain_v1.py` — the drone's own learning, growing net decides when to come home over a
   400-mission life (cold, aging, wind, silent damage). Compared with a timer, rules and fixed net sizes.
   Run: `python drone_brain_v1.py 10` (about 4 minutes).
+- `core.py` — shared core for all things: vectorised growing brains, memory, caution (fear of the new, scar,
+  comfort), battery physics.
+- `experiments/drone_fleet.py` — 200 drones live a year; own brain per drone vs one fleet brain vs rules.
+  Run: `python drone_fleet.py 200 400` (several minutes). Result: `experiments/fleet_200x400.txt`.
 - `docs/` — designs.

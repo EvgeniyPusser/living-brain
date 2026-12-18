@@ -1,0 +1,7 @@
+fleet of 200 drones, 400 days
+
+variant        survey h per drone   lost  neurons  err Wh   survey h by season: summer / autumn / winter / spring
+rules-15          26474     132.4   5376        0     nan   7801 / 6893 / 6746 / 5034
+rules-35           9764      48.8      2        0     nan   5398 / 3509 / 747 / 110
+own-brain         15841      79.2    102       40    0.54   7577 / 5130 / 2052 / 1082
+fleet-brain       16588      82.9     41       24    0.54   8174 / 5370 / 1917 / 1127
