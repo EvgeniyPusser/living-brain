@@ -1,0 +1,52 @@
+1728 living drones + 2 ordinary, 20 drones each, 400 days
+score = survey hours - 20 x lost, per drone-year
+
+ordinary drones (rules):
+  reserve 15%: score -2343.8  survey  149.2 h  lost 124.65
+  reserve 35%: score   30.2  survey   78.2 h  lost 2.40
+
+best 10 living drones:
+  A3B3C3D4E1G3: score   95.6  survey   95.6 h  lost 0.00
+  A3B2C3D4E1G3: score   94.6  survey   94.6 h  lost 0.00
+  A2B2C3D4E3G3: score   94.5  survey   94.5 h  lost 0.00
+  A3B3C1D3E1G2: score   94.2  survey   96.2 h  lost 0.10
+  A2B3C3D4E1G3: score   94.0  survey   94.0 h  lost 0.00
+  A2B2C3D2E1G3: score   94.0  survey   94.0 h  lost 0.00
+  A3B2C3D2E1G3: score   94.0  survey   95.0 h  lost 0.05
+  A3B3C2D3E1G2: score   93.9  survey   93.9 h  lost 0.00
+  A2B3C3D4E3G1: score   93.9  survey   95.9 h  lost 0.10
+  A3B3C2D4E1G2: score   93.9  survey   97.9 h  lost 0.20
+
+worst 3 living drones:
+  A1B1C2D1E3G1: score  -34.2  survey  114.8 h  lost 7.45  (empty 4.15, bus 1.75, body 1.55)
+  A1B2C1D1E3G1: score  -57.5  survey  107.5 h  lost 8.25  (empty 5.20, bus 1.65, body 1.40)
+  A1B1C1D1E3G1: score  -61.1  survey  106.9 h  lost 8.40  (empty 5.30, bus 1.60, body 1.50)
+
+each axis: average score of all living drones with that variant
+  A:
+    A1 central brain              score   38.8  lost 3.63
+    A2 centre + nodes             score   75.3  lost 0.43
+    A3 net in every part          score   74.9  lost 0.43
+    A4 no centre                  score   72.9  lost 0.51
+  B:
+    B1 firmware after assembly    score   63.7  lost 1.36
+    B2 embedded while forming     score   65.3  lost 1.20
+    B3 embedded + innate          score   67.5  lost 1.19
+  C:
+    C1 own experience             score   62.3  lost 1.38
+    C2 parts teach each other     score   64.3  lost 1.37
+    C3 fleet experience           score   70.5  lost 0.98
+    C4 inheritance                score   64.8  lost 1.27
+  D:
+    D1 heat thrown away           score   58.3  lost 1.38
+    D2 heats own part             score   65.0  lost 1.22
+    D3 carried where needed       score   69.5  lost 1.19
+    D4 carried + shivering        score   69.1  lost 1.22
+  E:
+    E1 one battery                score   72.5  lost 1.57
+    E2 battery + part stores      score   53.7  lost 1.15
+    E3 every part makes its own   score   70.2  lost 1.04
+  G:
+    G1 one cable                  score   56.5  lost 1.94
+    G2 wireless                   score   70.0  lost 0.90
+    G3 nerves + hormones          score   70.0  lost 0.91
